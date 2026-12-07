@@ -1,1 +1,340 @@
-{"app":{"name":"Luma & Bean","tagline":"Reviews dashboard"},"distribution":{"reviews":"reviews in total","subtitle":"Click a row to filter the review list","title":"Star distribution"},"empty":{"body":"Try a different star rating, source, or search term.","clear":"Clear all filters","title":"No reviews match these filters"},"filters":{"all":"All","answered":"Answered","clear":"Clear filters","needsReply":"Needs reply","of":"of","rating":"Rating","reviewsCount":"reviews","searchPlaceholder":"Search by name or review text…","showing":"Showing","source":"Source","title":"Reviews"},"footer":{"demo":"Demo data — all reviews, names and statistics are fictional samples for Luma & Bean, a fictional café chain.","madeWith":"Built with React, TypeScript, Vite and Tailwind CSS."},"header":{"bellNote":"reviews are still waiting for a reply.","branches":"3 branches · Riverside, Garden Street, Old Town","greeting":"Good morning, Maya","notifications":"Notifications","subtitle":"Here is how guests are rating Luma & Bean today"},"nav":{"branches":"Branches","dashboard":"Dashboard","inbox":"Inbox","reviews":"Reviews","settings":"Settings"},"review":{"answered":"Answered","justNow":"just now","needsReply":"Needs a reply","repliedIn":"replied in","replyFrom":"Reply from Luma & Bean","replyHint":"Replies are saved in your browser only.","replyPlaceholder":"Write a reply to this guest…","sendReply":"Send reply","sent":"Reply sent — stats updated.","via":"via"},"sources":{"share":"reviews across all sources","subtitle":"Click a source to filter the review list","title":"Review sources"},"stats":{"answered":"Answered","answeredSub":"of all reviews have a reply","avgRating":"Average rating","avgRatingSub":"Weighted from the star distribution","h":"h","hours":"h","m":"m","min":"min","needsReply":"waiting for a reply","needsReplySub":"Reply fast to keep the queue clear","replyTime":"Avg. reply time","replyTimeSub":"First reply, all sources combined","totalReviews":"Total reviews","totalReviewsSub":"Across Google, TripAdvisor, Yelp and Facebook"},"trend":{"chartLabel":"Line chart of the average weekly rating","latest":"Latest week","note":"Weekly average rating, 4.0 to 5.0 scale","reviewsInPeriod":"reviews in this period","subtitle":"Average rating per week, last 8 weeks","title":"Rating trend","vsStart":"vs first week"}}
+{
+  "nav": {
+    "links": [
+      "The desk",
+      "Sources",
+      "Pricing"
+    ],
+    "cta": "Book a walkthrough",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Guest feedback",
+    "title": "Every review, every property, one desk.",
+    "subtitle": "Lantern pulls reviews from Booking, Google, TripAdvisor and your own survey into one queue, drafts the reply in the guest's language, and shows the general manager which two complaints repeat.",
+    "cta": "Start with one property",
+    "secondary": "See a sample desk",
+    "note": "Works with 4 to 400 properties.",
+    "panel": {
+      "title": "Six properties · last 30 days",
+      "chartTitle": "Rating by week",
+      "colName": "Property",
+      "colOwner": "Manager",
+      "colStatus": "Rating",
+      "colValue": "Unanswered",
+      "kpis": [
+        {
+          "label": "Avg rating",
+          "value": "4.6",
+          "delta": "+0.2"
+        },
+        {
+          "label": "Replies",
+          "value": "94%",
+          "delta": "+11pt"
+        },
+        {
+          "label": "Response time",
+          "value": "6h",
+          "delta": "-9h"
+        },
+        {
+          "label": "Repeat issues",
+          "value": "2",
+          "delta": "-5"
+        }
+      ],
+      "bars": [
+        58,
+        62,
+        60,
+        71,
+        74,
+        70,
+        82
+      ],
+      "rows": [
+        {
+          "name": "Lantern Zamalek",
+          "owner": "Dina",
+          "status": "4.8",
+          "tone": "good",
+          "value": "3"
+        },
+        {
+          "name": "Lantern Maadi",
+          "owner": "Sherif",
+          "status": "4.5",
+          "tone": "good",
+          "value": "11"
+        },
+        {
+          "name": "Lantern Gouna",
+          "owner": "Mona",
+          "status": "4.2",
+          "tone": "warn",
+          "value": "19"
+        },
+        {
+          "name": "Lantern Luxor",
+          "owner": "Ali",
+          "status": "3.9",
+          "tone": "bad",
+          "value": "24"
+        }
+      ]
+    }
+  },
+  "kpis": {
+    "items": [
+      {
+        "value": "11",
+        "label": "Review sources",
+        "delta": "one inbox"
+      },
+      {
+        "value": "28",
+        "label": "Languages",
+        "delta": "reply drafted"
+      },
+      {
+        "value": "6 hrs",
+        "label": "Median reply time",
+        "delta": "down from 15"
+      },
+      {
+        "value": "94%",
+        "label": "Reviews answered",
+        "delta": "last quarter"
+      }
+    ]
+  },
+  "tabs": {
+    "eyebrow": "How it works",
+    "title": "From a one-star review to a fixed room",
+    "items": [
+      {
+        "label": "Collect",
+        "title": "Every source in one queue",
+        "body": "Booking, Google, TripAdvisor, Airbnb, Expedia and your post-stay survey arrive together, deduplicated and matched to the right property.",
+        "bullets": [
+          "No scrapers on your side",
+          "Guest history linked across stays",
+          "New reviews every 20 minutes"
+        ]
+      },
+      {
+        "label": "Reply",
+        "title": "A draft in the guest's language",
+        "body": "Lantern drafts the reply from your tone guide and the facts of the stay, then a manager edits and sends. Nothing goes out unreviewed.",
+        "bullets": [
+          "Tone guide per brand",
+          "Arabic, English, German, Russian",
+          "One-click approve"
+        ]
+      },
+      {
+        "label": "Fix",
+        "title": "The two things that keep repeating",
+        "body": "Complaints are tagged by cause, so the Monday meeting starts with the air conditioning in Gouna, not with a rating chart.",
+        "bullets": [
+          "Cause tags on every review",
+          "Repeat-issue alerts",
+          "Owner report by property"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "On the desk",
+    "title": "What the duty manager opens at 8am",
+    "intro": "Four screens, all of them short.",
+    "items": [
+      {
+        "title": "Unanswered queue, oldest first",
+        "body": "Sorted by how long a guest has been waiting, not by rating. The angry ones do not get buried."
+      },
+      {
+        "title": "Cause tags that mean something",
+        "body": "Cleanliness, noise, check-in, wifi, breakfast. Tagged automatically, corrected by a manager in one click."
+      },
+      {
+        "title": "Owner-ready monthly report",
+        "body": "A one-page PDF per property: rating trend, response rate, top three causes, what was fixed."
+      },
+      {
+        "title": "Arabic replies that read Arabic",
+        "body": "Not a machine translation. The Arabic draft is written for the guest, and a manager can rewrite it."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "Where it started",
+    "title": "A hotel group answering reviews from four inboxes",
+    "body": "Six properties, four review sites, and a receptionist copying reviews into a spreadsheet at the end of every shift. Lantern started as that spreadsheet with a queue on top, then grew the reply drafts because writing them took longer than reading.",
+    "bullets": [
+      "Built with a Cairo hotel group",
+      "Live since June 2025",
+      "Six properties on day one, 41 today"
+    ],
+    "photoAlt": "Hotel reception desk with a laptop open",
+    "caption": "Front desk, Zamalek"
+  },
+  "integrations": {
+    "title": "Where guests write",
+    "items": [
+      "Booking.com",
+      "Google",
+      "TripAdvisor",
+      "Airbnb",
+      "Expedia",
+      "WhatsApp",
+      "Instagram",
+      "Survey"
+    ]
+  },
+  "proof": {
+    "quote": "We went from answering a third of our reviews to answering nearly all of them, and the Gouna noise complaint stopped repeating after the second month.",
+    "attribution": "Dina Kamel",
+    "role": "Group operations manager, 41 properties"
+  },
+  "plans": {
+    "eyebrow": "Pricing",
+    "title": "Per property, not per review",
+    "intro": "Every plan includes all sources and unlimited replies.",
+    "badge": "First month free",
+    "items": [
+      {
+        "name": "Single",
+        "price": "$49",
+        "period": "/ property / month",
+        "blurb": "One hotel or restaurant",
+        "features": [
+          "All sources",
+          "Reply drafts",
+          "Cause tags",
+          "Monthly PDF"
+        ],
+        "cta": "Start free",
+        "featured": false
+      },
+      {
+        "name": "Group",
+        "price": "$39",
+        "period": "/ property / month",
+        "blurb": "5 to 40 properties",
+        "features": [
+          "Group dashboard",
+          "Owner reports",
+          "Tone guide per brand",
+          "Arabic and English",
+          "Priority support"
+        ],
+        "cta": "Book a walkthrough",
+        "featured": true
+      },
+      {
+        "name": "Chain",
+        "price": "Talk to us",
+        "period": "",
+        "blurb": "40+ properties",
+        "features": [
+          "SSO",
+          "Custom sources",
+          "Data residency",
+          "Named success manager"
+        ],
+        "cta": "Talk to us",
+        "featured": false
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "What groups ask first",
+    "items": [
+      {
+        "q": "Do we need to give you our Booking password?",
+        "a": "No. Booking and Google connect through official partner access, and the rest through a read-only link you can revoke."
+      },
+      {
+        "q": "Who approves replies?",
+        "a": "Whoever you name. Lantern drafts, a manager approves. Auto-send is off unless you turn it on per property."
+      },
+      {
+        "q": "Can each property keep its own tone?",
+        "a": "Yes. A tone guide per brand, and per property if the group wants it."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Next",
+    "title": "Bring one property for a month",
+    "body": "Connect one hotel, see the queue fill for thirty days, and compare your response rate with what it is now.",
+    "bullets": [
+      "One property, one month",
+      "No long contract",
+      "Your replies stay yours"
+    ],
+    "note": "We ask for the property name, nothing else."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Work email",
+    "message": "How many properties",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@group.com",
+    "messagePlaceholder": "6 properties, Cairo and Gouna",
+    "submit": "Book a walkthrough",
+    "success": "Booked. We will send two times that suit your timezone.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Lantern puts every guest review in one queue, drafts the reply in the guest's language and shows which complaints repeat.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          "The desk",
+          "Sources",
+          "Reports",
+          "Integrations"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Customers",
+          "Security",
+          "Status"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Book a walkthrough",
+          "Support",
+          "LinkedIn"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Lantern, Cairo",
+    "top": "Back to top",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "LANTERN — Every review, every property, one desk.",
+    "description": "Lantern pulls reviews from Booking, Google, TripAdvisor and your own survey into one queue, drafts the reply in the guest's language, and shows the general manager which two compla"
+  }
+}
